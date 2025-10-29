@@ -1,0 +1,61 @@
+[
+  {
+    "title": "Electrical Estimating — Kato Electrical Test",
+    "year": "2025",
+    "category": "Estimating",
+    "summary": "Bluebeam Revu workflows for a $500K project: quantity takeoffs, fixture/device counts, distribution, CSV/PDF exports.",
+    "bullets": [
+      "Custom Tool Chest groups; color‑coded markups by type",
+      "Counts for lighting, emergency, panelboards/transformers, fire‑alarm",
+      "CSV/PDF reports for summary & comparison"
+    ],
+    "tags": [
+      "Bluebeam Revu",
+      "Takeoffs",
+      "Electrical"
+    ]
+  },
+  {
+    "title": "Embedded System — Arduino Music Box",
+    "year": "2025",
+    "category": "Embedded",
+    "summary": "Arduino Mega control system integrating RTTTL audio, stepper motion (ULN2003 + 28BYJ‑48), PWM LED fades, LCD UI.",
+    "bullets": [
+      "LCD + rotary encoder UI; microSD song storage",
+      "Transistor‑driven LED arrays; synchronized light/motion",
+      "Libraries: AccelStepper, anyRTTTL, LiquidCrystal"
+    ],
+    "tags": [
+      "Arduino",
+      "C/C++",
+      "Control"
+    ]
+  },
+  {
+    "title": "Solar Energy for Self‑Sustaining Housing",
+    "category": "Power",
+    "summary": "Concept with Algonquin First Nations Reserve: cost‑effective solar heating, placement & output estimates, cost optimization.",
+    "bullets": [
+      "Panel layout & output estimates",
+      "Budget & schedule considerations"
+    ],
+    "tags": [
+      "Solar",
+      "Budgeting"
+    ]
+  },
+  {
+    "title": "Fuzzy Logic Controller — DC Motor Speed",
+    "category": "Controls",
+    "summary": "Fuzzy Logic Controller in MATLAB/Simulink; validated against PID via ITAE performance tests.",
+    "bullets": [
+      "Rule base & membership functions",
+      "Performance comparison vs PID"
+    ],
+    "tags": [
+      "MATLAB",
+      "Simulink",
+      "Control"
+    ]
+  }
+]
